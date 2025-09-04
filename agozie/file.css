@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.emezie {
+  /* border: 2px solid black; */
+  /* display: inline-block; */
+  height: 10vh;
+  width: 100vw;
+  margin-left: 35vw;
+  background-color: aquamarine;
+  text-decoration: none;
+}
+
+ul,
+li {
+  display: inline-block;
+  padding: 10px;
+  margin-left: 3vw;
+}
+
+li,
+a {
+  font-size: 25px;
+  text-decoration: none;
+  color: black;
+}
+
+a:hover {
+  background-color: red;
+  color: black;
+}
+
+button {
+  padding: 6px;
+  width: 5vw;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background-color: red;
+  color: black;
+}
